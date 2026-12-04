@@ -1,0 +1,13 @@
+# SQLite databases
+*.db
+*.sqlite3
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and OS files
+.env
+.DS_Store
